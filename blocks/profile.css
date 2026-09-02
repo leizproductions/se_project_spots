@@ -20,6 +20,8 @@
 .profile__column {
   display: flex;
   flex-direction: column;
+  flex: 1;
+  min-height: 200px;
 }
 
 .profile__name {
@@ -28,7 +30,7 @@
   font-weight: 500;
   font-size: 32px;
   line-height: 1;
-  color:#212121;
+  color: #212121;
   max-width: 420px;
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -46,14 +48,13 @@
   -webkit-box-orient: vertical;
   overflow: hidden;
   max-width: 420px;
-  color:#212121;
+  color: #212121;
   opacity: 0.7;
 }
 
 .profile__edit-btn {
   margin-top: auto;
   min-width: 107px;
-  height: 16px;
   border: none;
   background-color: #fcf5e5;
   font-family: "Poppins", sans-serif;
@@ -63,8 +64,8 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  padding-top: 114px;
   cursor: pointer;
+  padding: 8px 12px;
 }
 
 .profile__edit-btn:hover {
