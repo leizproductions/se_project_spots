@@ -83,6 +83,10 @@ const previewModalCloseBtn = previewModal.querySelector(".modal__close-btn");
 const previewImageEl = previewModal.querySelector(".modal__image");
 const previewCaptionEl = previewModal.querySelector(".modal__caption");
 
+previewModalCloseBtn.addEventListener("click", () => {
+  closeModal(previewModal);
+});
+
 const cardTemplate = document
   .querySelector("#card-template")
   .content.querySelector(".card");
@@ -114,16 +118,10 @@ function getCardElement(data) {
     openModal(previewModal);
   });
 
-  previewModalCloseBtn.addEventListener("click", () => {
-    previewImageEl.src = data.link;
-    previewImageEl.alt = data.name;
-    previewCaptionEl.textContent = data.name;
-    closeModal(previewModal);
-  });
-
-  console.log(cardElement);
   return cardElement;
 }
+
+
 
 newPostBtn.addEventListener("click", () => openModal(newPostModal));
 
@@ -140,6 +138,8 @@ function handleAddCardSubmit(evt) {
   const cardElement = getCardElement(inputValues);
   cardsList.prepend(cardElement);
 
+  evt.target.reset();
+
   closeModal(newPostModal);
 }
 
@@ -147,5 +147,5 @@ addCardFormElement.addEventListener("submit", handleAddCardSubmit);
 
 initialCards.forEach(function (item) {
   const cardElement = getCardElement(item);
-  cardsList.append(cardElement);
+  cardsList.prepend(cardElement);
 });

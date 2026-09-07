@@ -17,6 +17,7 @@
 }
 
 .modal_type_preview {
+  z-index: 999;
   padding: 0 16px;
 }
 
@@ -31,6 +32,7 @@
 }
 
 .modal_is-opened {
+  z-index: 999;
   opacity: 1;
   visibility: visible;
 }

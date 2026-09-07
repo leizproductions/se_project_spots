@@ -9,15 +9,16 @@
   object-fit: cover;
   display: block;
   cursor: pointer;
-  transition: transform .15s ease, opacity .15s ease;
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease;
 }
 
 .card__image:hover,
 .card__image:focus {
-  opacity: .95;
+  opacity: 0.95;
   transform: translateY(-2px);
 }
-
 
 .card__content {
   display: flex;
@@ -59,18 +60,22 @@
 }
 
 .card__delete-btn {
+  z-index: 10;
   width: 32px;
   height: 32px;
   position: absolute;
   top: 10px;
   right: 10px;
-  background: transparent;
+  background-image: url("../images/spots-images/TrashCan.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-color: transparent;
   border: none;
   cursor: pointer;
 }
 
 .card__delete-btn:hover {
-content: url(../images/spots-images/RedTrash.svg);
+  background-image: url(../images/spots-images/RedTrash.svg);
 }
 
 .card__like-btn_active:hover {
