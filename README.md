@@ -1,46 +1,59 @@
+
 # Spots
 
-A simple, beginner-friendly image-sharing webpage built as part of my TripleTen software engineering program. This project focuses on practicing responsive layout, working with design specs, and building clean, organized HTML and CSS.
+A responsive image-sharing web application built as part of the TripleTen Software Engineering program. This project focuses on JavaScript interactivity, DOM manipulation, form validation, and modal functionality.
 
 ## 📌 Project Overview
 
-Spots is a small image-sharing app interface where users can view a profile section and a gallery of image cards. The goal of this project was to learn how to:
+Spots allows users to manage a profile and interact with a gallery of image cards.
 
-- Work with Figma design specs
-- Build responsive layouts using CSS Grid and Flexbox
-- Organize a project using the BEM methodology
-- Use custom fonts with `@font-face`
-- Create clean, readable, beginner-friendly code
+The goal of this project was to learn how to:
 
-This is one of the early foundational projects in the program, helping build the skills needed for more advanced interactivity later on.
+- Work with JavaScript to create interactive webpages
+- Manipulate the DOM dynamically
+- Build reusable modal functionality
+- Validate forms and display error messages
+- Create, like, preview, and delete cards
+- Organize code into maintainable modules and functions
 
 ## ✨ Features
 
-- Responsive layout that adapts to different screen sizes
-- Profile section with editable user information
-- Image grid built with CSS Grid
-- Custom fonts using `@font-face`
-- Clean, structured CSS using BEM
+- Edit profile information
+- Add new image cards dynamically
+- Like and unlike cards
+- Delete cards
+- Preview images in a modal window
+- Close modals using:
+  - Close button
+  - Overlay click
+  - Escape key
+- Real-time form validation
+- Responsive layout for multiple screen sizes
 
 ## 🛠️ Tech Stack
 
-- HTML5  
-- CSS3  
-- Flexbox & Grid  
-- BEM Methodology  
-- Custom Fonts (Poppins)
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- Flexbox & Grid
+- BEM Methodology
+- Form Validation
 
 ## 📚 What I Learned
 
-- How to read and follow design specs from Figma
-- How to structure a webpage using semantic HTML
-- How to build responsive layouts using media queries
-- How to load and use custom fonts
-- How to keep CSS organized using BEM
-- How to debug layout issues and match a design closely
+- DOM manipulation and event handling
+- Creating reusable JavaScript functions
+- Working with arrays and objects
+- Form validation techniques
+- Managing modal interactions
+- Dynamic content rendering
+- Debugging JavaScript and browser console errors
 
 ## 🚀 Live Demo
 
-- [deployment link](https://leizproductions.github.io/se_project_spots/)
-- check out [Spots Stage 2 Presentation](https://drive.google.com/file/d/10aoHtuSc_0mVz4Etbh55hqIpbM9d6Df2/view?usp=sharing), where I describe my 
- project and some challenges I faced while building it.
+**Deployment:** [View Spots Live](https://leizproductions.github.io/se_project_spots/)
+
+**Presentation:** [Watch Project Presentation](https://www.loom.com/share/5399c566342d4e77881e07aee85ae26c)
+
+Check out the presentation to see the project walkthrough and hear about some of the challenges I faced while building it.
+

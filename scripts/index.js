@@ -1,4 +1,5 @@
 const initialCards = [
+
   {
     name: "Golden Gate Bridge",
     link: "https://practicum-content.s3.us-west-1.amazonaws.com/software-engineer/spots/7-photo-by-griffin-wooldridge-from-pexels.jpg",
@@ -31,10 +32,21 @@ const initialCards = [
 
 function openModal(modal) {
   modal.classList.add("modal_is-opened");
+
+  document.addEventListener("keydown", handleEscape);
 }
 
 function closeModal(modal) {
   modal.classList.remove("modal_is-opened");
+  document.removeEventListener("keydown", handleEscape);
+}
+
+function handleEscape(evt) {
+  if (evt.key === "Escape") {
+    const openedModal = document.querySelector(".modal_is-opened");
+
+    closeModal(openedModal);
+  }
 }
 
 const editProfileBtn = document.querySelector(".profile__edit-btn");
@@ -77,6 +89,7 @@ const newPostCloseBtn = newPostModal.querySelector(".modal__close-btn");
 const addCardFormElement = newPostModal.querySelector(".modal__form");
 const linkInput = addCardFormElement.querySelector("#card-image-input");
 const nameInput = addCardFormElement.querySelector("#card-caption-input");
+const cardSubmitBtn = newPostModal.querySelector(".modal__submit-btn");
 
 const previewModal = document.querySelector("#preview-modal");
 const previewModalCloseBtn = previewModal.querySelector(".modal__close-btn");
@@ -85,6 +98,16 @@ const previewCaptionEl = previewModal.querySelector(".modal__caption");
 
 previewModalCloseBtn.addEventListener("click", () => {
   closeModal(previewModal);
+});
+
+const modals = document.querySelectorAll(".modal");
+
+modals.forEach((modal) => {
+  modal.addEventListener("click", (evt) => {
+    if (evt.target.classList.contains("modal")) {
+      closeModal(modal);
+    }
+  });
 });
 
 const cardTemplate = document
@@ -121,8 +144,6 @@ function getCardElement(data) {
   return cardElement;
 }
 
-
-
 newPostBtn.addEventListener("click", () => openModal(newPostModal));
 
 newPostCloseBtn.addEventListener("click", () => closeModal(newPostModal));
@@ -139,7 +160,7 @@ function handleAddCardSubmit(evt) {
   cardsList.prepend(cardElement);
 
   evt.target.reset();
-
+  disableButton(cardSubmitBtn, settings);
   closeModal(newPostModal);
 }
 
