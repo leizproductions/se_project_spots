@@ -51,7 +51,7 @@ const disableButton = (buttonEl, config) => {
   buttonEl.classList.add(config.inactiveButtonClass);
 };
 
-const resetValidation = (formEl, inputEl, inputList) => {
+const resetValidation = (formEl, inputEl, inputList, config) => {
   inputList.forEach((input) => {
     hideInputError(formEl, input)
   });
