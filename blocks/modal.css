@@ -138,6 +138,7 @@ opacity: 0.4;
 
 .modal__submit-btn_disabled {
  opacity: 0.5;
+ pointer-events: none;
 }
 
 .modal__image-container {
