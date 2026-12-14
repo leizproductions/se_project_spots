@@ -69,7 +69,8 @@ editProfileBtn.addEventListener("click", () => {
 
   resetValidation(
     editProfileForm,
-    settings
+    [editProfileNameInput, editProfileDescriptionInput],
+    settings,
   );
   openModal(editProfileModal);
 });
